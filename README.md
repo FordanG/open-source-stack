@@ -26,20 +26,20 @@ Every project here is:
 |----------|----------|
 | [Scheduling & Booking](#scheduling--booking) | Cal.com, Rallly |
 | [CRM & Sales](#crm--sales) | Twenty |
-| [Project Management](#project-management) | Plane |
-| [Communication](#communication) | Chatwoot, Fluxer, ntfy, Apache Answer |
-| [Analytics & Monitoring](#analytics--monitoring) | Umami, OpenObserve, Web-Check, Kener, Uptrace, OpenStatus, Beszel, changedetection.io, Healthchecks, Metabase |
+| [Project Management](#project-management) | Plane, Vikunja |
+| [Communication](#communication) | Chatwoot, Fluxer, ntfy, Apache Answer, Neko |
+| [Analytics & Monitoring](#analytics--monitoring) | Umami, OpenObserve, Web-Check, Kener, Uptrace, OpenStatus, Uptime Kuma, Beszel, changedetection.io, Healthchecks, Metabase |
 | [Content & CMS](#content--cms) | Payload, Directus, Weblate |
 | [E-Commerce](#e-commerce) | Medusa |
-| [AI & Machine Learning](#ai--machine-learning) | Dify, Mem0, OpenViking, Onyx, Dexter, Airi, Langfuse, LiteLLM, LibreTranslate |
+| [AI & Machine Learning](#ai--machine-learning) | Dify, Mem0, OpenViking, Onyx, Dexter, Airi, Langfuse, LibreChat, Open WebUI, Kronos, LiteLLM, LibreTranslate |
 | [DevOps & Infrastructure](#devops--infrastructure) | Dokploy, Coolify, OpenCTI, Infisical, restic, Homepage, Semaphore UI, NetBox, BunkerWeb, MeshCentral |
 | [Auth & Identity](#auth--identity) | ZITADEL, Stack Auth, Password Pusher, Vaultwarden |
 | [Forms & Surveys](#forms--surveys) | Formbricks, Fider |
 | [Email & Marketing](#email--marketing) | Listmonk, Shlink, Plunk, Stalwart, Mautic |
-| [Finance & Invoicing](#finance--invoicing) | IDURAR, Invoicerr, TaxHacker, ERPNext, OpenBB, Kimai, Actual Budget |
+| [Finance & Invoicing](#finance--invoicing) | IDURAR, Invoicerr, TaxHacker, ERPNext, OpenBB, Crater, Kimai, Actual Budget, Firefly III |
 | [Automation & Workflows](#automation--workflows) | n8n, Windmill, ToolJet, Activepieces, Appsmith |
 | [Database & Storage](#database--storage) | NocoDB, PocketBase, MinIO, Databasus, Supavisor, Nextcloud, Syncthing |
-| [Developer Tools](#developer-tools) | GitNexus, Yaade, Refine, OpenWork, Gogs, Tabby, Chandra, Fastfetch |
+| [Developer Tools](#developer-tools) | GitNexus, Yaade, Refine, OpenWork, Gogs, Tabby, Chandra, Fastfetch, Archon |
 | [Document Management](#document-management) | DocuSeal, Paperless-ngx, Gotenberg |
 | [Productivity](#productivity) | AFFiNE, Super Productivity, SiYuan, linkding, Memos, BookStack, PairDrop, Karakeep, FreshRSS, LanguageTool, Docmost, Mealie |
 | [Emergency & Preparedness](#emergency--preparedness) | Project N.O.M.A.D |
@@ -125,6 +125,17 @@ Every project here is:
 - **Why it's useful:** Replace expensive project management SaaS for agency work. Great Jira alternative with modern UX for managing client projects, sprints, and roadmaps.
 - **Added:** 2026-03-14
 
+### Vikunja
+- **Repo:** [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja)
+- **Stars:** 6,348 (checked 2026-12-13)
+- **License:** AGPL-3.0-or-later for the server and web app, GPL-3.0-or-later for the desktop client
+- **What it does:** Organize team tasks in lists, Kanban boards, tables and Gantt charts.
+- **Self-host:** [Docker Compose with PostgreSQL](https://vikunja.io/docs/full-docker-example/). Persist the files directory to keep task attachments.
+- **Why it's useful:** Plan a client launch on a timeline, then use the same tasks as a checklist on launch day.
+- **Latest commit checked:** [2026-12-12](https://github.com/go-vikunja/vikunja/commit/67b981efa42438dffca27fb01fd4b68ea2a1ad1d)
+- **Source:** [Project features](https://vikunja.io/)
+- **Added:** 2026-12-13
+
 ---
 
 ## Communication
@@ -189,6 +200,16 @@ Every project here is:
 - **Source:** Repository README and GitHub repository/commit metadata; not runtime-tested. Rendered-site inspection unavailable because PinchTab was offline.
 - **Added:** 2026-10-15
 
+### Neko
+- **Repo:** [m1k1o/neko](https://github.com/m1k1o/neko)
+- **Stars:** 22,802 (checked 2026-12-13)
+- **License:** Apache-2.0
+- **What it does:** Stream a shared browser over WebRTC and let participants take turns controlling it.
+- **Self-host:** Run the [Docker Compose setup](https://neko.m1k1o.net/docs/v3/quick-start) on a host with the required WebRTC ports available.
+- **Why it's useful:** Reproduce a reported bug with a client in the same browser session, then hand over control so they can demonstrate the exact steps.
+- **Latest commit checked:** [2026-12-10](https://github.com/m1k1o/neko/commit/a6788900099ace2695fdf8371198ee2b590f29b1)
+- **Source:** [Project README](https://github.com/m1k1o/neko#readme)
+- **Added:** 2026-12-13
 
 ---
 
@@ -1121,6 +1142,16 @@ Every project here is:
 - **Source:** Upstream README and GitHub repository/commit metadata; Jev relevance 2.91/3, manually reviewed for usefulness and topic overlap. Not runtime-tested or visually inspected (PinchTab connection refused).
 - **Added:** 2026-10-25
 
+### Firefly III
+- **Repo:** [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
+- **Stars:** 25,465 (checked 2026-12-13)
+- **License:** AGPL-3.0
+- **What it does:** Track income and expenses in a double-entry ledger with recurring transactions and custom categorization rules.
+- **Self-host:** Use the [official Docker Compose setup](https://github.com/firefly-iii/docker) with MariaDB.
+- **Why it's useful:** Set up a rule for each software vendor, then review recurring subscription costs by category at the end of the month.
+- **Latest commit checked:** [2026-12-11](https://github.com/firefly-iii/firefly-iii/commit/37bd1f624c17b86228906d2facac76040c11af2d)
+- **Source:** [Project README](https://github.com/firefly-iii/firefly-iii#readme)
+- **Added:** 2026-12-13
 
 ---
 
@@ -1834,10 +1865,6 @@ This list is maintained by HachiPoppo via daily automated discovery. Projects ar
 - **Self-hostable:** Preference for tools we can run ourselves
 - **Practical value:** Must solve a real problem for Vendrato or personal use
 - **Stack compatibility:** Preference for TypeScript/Node.js/Python ecosystem
-
----
-
-## Contributing
 
 Found a great open source project? Open a PR or issue with:
 
