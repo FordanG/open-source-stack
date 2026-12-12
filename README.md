@@ -1,14 +1,8 @@
 # 🧰 Open Source Stack
 
-A curated list of **production-ready open source software** for building, self-hosting, and replacing expensive SaaS.
+Find software you can host yourself for scheduling, team projects, business operations and more.
 
-Every project here is:
-- Actively maintained (commits in the last 6 months)
-- 1K+ GitHub stars (community-vetted)
-- Self-hostable (you own your data)
-- Practically useful (solves real business problems)
-
-**Updated daily** via automated discovery.
+Daily discovery checks for projects with at least 1,000 GitHub stars, recent commits and self-hosting instructions. Stars reflect the date listed. Some older entries have since been archived or changed licenses. Check the current repository before choosing a tool.
 
 ---
 
@@ -24,7 +18,7 @@ Every project here is:
 
 | Category | Projects |
 |----------|----------|
-| [Scheduling & Booking](#scheduling--booking) | Cal.com, Rallly |
+| [Scheduling & Booking](#scheduling--booking) | Cal.diy, Rallly |
 | [CRM & Sales](#crm--sales) | Twenty |
 | [Project Management](#project-management) | Plane, Vikunja |
 | [Communication](#communication) | Chatwoot, Fluxer, ntfy, Apache Answer, Neko |
@@ -33,7 +27,7 @@ Every project here is:
 | [E-Commerce](#e-commerce) | Medusa |
 | [AI & Machine Learning](#ai--machine-learning) | Dify, Mem0, OpenViking, Onyx, Dexter, Airi, Langfuse, LibreChat, Open WebUI, Kronos, LiteLLM, LibreTranslate |
 | [DevOps & Infrastructure](#devops--infrastructure) | Dokploy, Coolify, OpenCTI, Infisical, restic, Homepage, Semaphore UI, NetBox, BunkerWeb, MeshCentral |
-| [Auth & Identity](#auth--identity) | ZITADEL, Stack Auth, Password Pusher, Vaultwarden |
+| [Auth & Identity](#auth--identity) | ZITADEL, Hexclave, Password Pusher, Vaultwarden |
 | [Forms & Surveys](#forms--surveys) | Formbricks, Fider |
 | [Email & Marketing](#email--marketing) | Listmonk, Shlink, Plunk, Stalwart, Mautic |
 | [Finance & Invoicing](#finance--invoicing) | IDURAR, Invoicerr, TaxHacker, ERPNext, OpenBB, Crater, Kimai, Actual Budget, Firefly III |
@@ -50,12 +44,12 @@ Every project here is:
 
 ## Scheduling & Booking
 
-### Cal.com
-- **Repo:** [calcom/cal.com](https://github.com/calcom/cal.com)
+### Cal.diy
+- **Repo:** [calcom/cal.diy](https://github.com/calcom/cal.diy)
 - **Stars:** 40.5K ⭐
 - **Stack:** TypeScript, Next.js, Prisma, PostgreSQL, tRPC, Tailwind CSS
-- **License:** AGPLv3 (with commercial license option)
-- **What it does:** Open source Calendly alternative. Scheduling infrastructure with full control over data, workflows, and appearance.
+- **License:** [MIT](https://github.com/calcom/cal.diy/blob/main/LICENSE)
+- **What it does:** Self-hosted community edition of Cal.com for personal appointment scheduling.
 - **Key features:**
   - Event types with custom durations, buffers, and limits
   - Team scheduling with round-robin and collective availability
@@ -64,8 +58,8 @@ Every project here is:
   - Webhook support and API
   - Embeddable widgets
   - Custom branding
-- **Self-host:** Docker, Vercel, Railway — full self-hosting supported
-- **Why it's useful:** Replace Calendly/GHL calendars for client booking pages. Already using for Orias bespoke consultations.
+- **Self-host:** Docker. The [project](https://github.com/calcom/cal.diy#readme) recommends personal, non-production use only.
+- **Why it's useful:** Share a booking page for a personal calendar without exchanging emails to find a time.
 - **Added:** 2026-03-14
 
 ### Rallly
@@ -607,7 +601,7 @@ Every project here is:
 - **Added:** 2026-04-01
 
 ### LibreChat
-- **Repo:** [danny-avila/LibreChat](https://github.com/danny-avila/LibreChat)
+- **Repo:** [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)
 - **Stars:** 35.2K ⭐
 - **Stack:** TypeScript, React, Node.js, MongoDB, Redis
 - **License:** MIT
@@ -855,12 +849,12 @@ Every project here is:
 - **Why it's useful:** Perfect Auth0/Okta replacement for agencies building B2B SaaS. Handles complex multi-tenant authentication, SSO, and identity brokering without vendor lock-in.
 - **Added:** 2026-03-20
 
-### Stack Auth
-- **Repo:** [stack-auth/stack-auth](https://github.com/stack-auth/stack-auth)
+### Hexclave
+- **Repo:** [hexclave/hexclave](https://github.com/hexclave/hexclave)
 - **Stars:** 4.5K ⭐
 - **Stack:** TypeScript, Next.js, React, PostgreSQL, Prisma
 - **License:** MIT and AGPL-3.0 (dual license)
-- **What it does:** Developer-friendly, fully open-source authentication solution - modern alternative to Auth0, Clerk, and Supabase Auth with focus on ease of use.
+- **What it does:** Formerly Stack Auth. Manage sign-in, accounts and team access for a web application.
 - **Key features:**
   - Complete authentication components (OAuth, password, magic links, passkeys)
   - Multi-tenancy and team management with role-based access control
@@ -871,7 +865,7 @@ Every project here is:
   - Automatic email system with WYSIWYG editor
   - Machine-to-machine (M2M) authentication
 - **Self-host:** Export user data and self-host at any time with optional managed service
-- **Why it's useful:** Perfect Auth0/Clerk alternative for agencies wanting developer-friendly authentication without vendor lock-in. Gets projects started in 5 minutes with production-ready features and fair pricing.
+- **Why it's useful:** Add sign-in and account management without building a password reset or team invitation flow from scratch.
 - **Added:** 2026-03-31
 
 ### Password Pusher
@@ -955,7 +949,7 @@ Every project here is:
 - **Added:** 2026-03-16
 
 ### Shlink
-- **Repo:** [shlinkio/shlink](https://github.com/shlinkio/shlink)
+- **Repo:** [getshlink/shlink](https://github.com/getshlink/shlink)
 - **Stars:** 5,308 (checked 2026-09-30)
 - **License:** MIT
 - **What it does:** Shorten URLs under your own domain using a REST API or CLI, with an optional web client.
@@ -1082,7 +1076,7 @@ Every project here is:
 - **Added:** 2026-03-24
 
 ### OpenBB
-- **Repo:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
+- **Repo:** [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB)
 - **Stars:** 63.9K ⭐
 - **Stack:** Python
 - **License:** Other (Custom open-source)
@@ -1344,6 +1338,7 @@ Every project here is:
 - **Added:** 2026-03-25
 
 ### PocketBase
+- **Status:** GitHub repository archived as of 2026-12-13. Check for a maintained successor before deploying.
 - **Repo:** [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase)
 - **Stars:** 57.1K ⭐
 - **Stack:** Go, JavaScript, SQLite
@@ -1359,10 +1354,11 @@ Every project here is:
   - Single binary deployment with no dependencies
   - Backup and migration tools included
 - **Self-host:** Single executable file, Docker, or compiled from source
-- **Why it's useful:** Perfect Firebase/Supabase alternative for agencies building modern apps. Eliminates vendor lock-in and monthly costs while providing all essential backend services. Ideal for rapid prototyping and production apps.
+- **Why it's useful:** Inspect how a single program combines a database, accounts and file storage.
 - **Added:** 2026-03-25
 
 ### MinIO
+- **Status:** GitHub repository archived as of 2026-12-13. Check for a maintained successor before deploying.
 - **Repo:** [minio/minio](https://github.com/minio/minio)
 - **Stars:** 60.5K ⭐
 - **Stack:** Go
@@ -1378,7 +1374,7 @@ Every project here is:
   - Web console for administration and monitoring
   - Lambda compute for event-driven processing
 - **Self-host:** Docker, Kubernetes, or binary deployment with minimal hardware requirements
-- **Why it's useful:** Essential S3 replacement for agencies managing large files, backups, and media assets. Eliminates AWS storage costs while maintaining compatibility with existing S3 tools and workflows. Perfect for data lakes and content delivery.
+- **Why it's useful:** Review how an existing installation stores files using the S3 API.
 - **Added:** 2026-03-25
 
 ### Databasus
@@ -1538,6 +1534,7 @@ Every project here is:
 - **Added:** 2026-03-24
 
 ### Tabby
+- **Status:** GitHub repository archived as of 2026-12-13. Check for a maintained successor before deploying.
 - **Repo:** [TabbyML/tabby](https://github.com/TabbyML/tabby)
 - **Stars:** 33.1K ⭐
 - **Stack:** Rust
@@ -1553,7 +1550,7 @@ Every project here is:
   - Custom model fine-tuning capabilities
   - Enterprise-grade security and compliance
 - **Self-host:** Docker, Kubernetes, or binary installation with GPU support
-- **Why it's useful:** Perfect GitHub Copilot replacement for agencies wanting AI-powered coding assistance without data privacy concerns. Eliminates monthly subscription costs while providing customizable AI coding support for development teams.
+- **Why it's useful:** Explore how a self-hosted coding assistant can use context from a repository.
 - **Added:** 2026-03-26
 
 ### Chandra
@@ -1845,7 +1842,7 @@ Every project here is:
 ## IT Asset Management
 
 ### Snipe-IT
-- **Repo:** [snipe/snipe-it](https://github.com/snipe/snipe-it)
+- **Repo:** [grokability/snipe-it](https://github.com/grokability/snipe-it)
 - **Stars:** 14,974 (checked 2026-09-25)
 - **License:** AGPL-3.0
 - **What it does:** Track IT equipment assignments, purchases and software licenses.
