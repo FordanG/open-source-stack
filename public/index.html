@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Open Source Stack by Vendrato</title>
+  <meta name="description" content="Find software you can host yourself. Search Vendrato’s collection by task or category, compare options and save tools for later.">
+  <meta name="theme-color" content="#f8f8f5">
+  <link rel="canonical" href="https://stack.vendrato.com/">
+  <link rel="icon" href="/favicon.png">
+  <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body id="top" tabindex="-1">
+  <a class="skip" href="#browse">Skip to tools</a>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="https://vendrato.com/" aria-label="Vendrato home"><img width="156" height="31" src="/assets/vendrato.png" alt="Vendrato"></a>
+      <div class="tabs">
+        <a id="all" href="/" aria-current="page">Browse</a>
+        <a id="saved" href="/?saved=1"><svg class="icon"><use href="/assets/icons.svg#bookmark"/></svg>Saved <span id="totalSaved">0</span></a>
+      </div>
+      <button id="about" type="button">About</button>
+      <a class="github" href="https://github.com/FordanG/open-source-stack" target="_blank" rel="noopener noreferrer" aria-label="View collection on GitHub">
+        <svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38l-.01-1.49c-2.23.49-2.69-.95-2.69-.95-.36-.92-.89-1.17-.89-1.17-.73-.49.06-.49.06-.49.81.06 1.23.83 1.23.83.72 1.22 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.87.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4.02 0c1.53-1.03 2.2-.82 2.2-.82.43 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.08-1.88 3.75-3.66 3.95.29.25.54.74.54 1.5l-.01 2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+        <span>View on GitHub</span>
+      </a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="heading">
+      <div class="wrap">
+        <img class="art" src="/assets/stack.svg" width="512" height="300" alt="">
+        <div class="intro">
+          <h1 id="heading">Open Source Stack<span>.</span></h1>
+          <p id="lead">Explore handpicked tools you can host yourself.</p>
+          <div class="search" role="search">
+            <svg class="icon"><use href="/assets/icons.svg#search"/></svg>
+            <input id="query" type="search" placeholder="Search by tool, task or category" autocomplete="off" aria-label="Search by tool, task or category" maxlength="120">
+            <kbd aria-hidden="true">/</kbd>
+            <button id="clear" hidden aria-label="Clear search"><svg class="icon"><use href="/assets/icons.svg#x"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap catalog" id="browse" tabindex="-1">
+      <aside>
+        <h2>Categories</h2>
+        <div id="categories"></div>
+      </aside>
+      <section class="directory" aria-labelledby="resultTitle">
+        <div class="toolbar">
+          <h2 id="resultTitle">All tools <span id="count"></span></h2>
+          <label class="picker mobile">
+            <svg class="icon"><use href="/assets/icons.svg#list-filter"/></svg>
+            <span id="categoryLabel">Categories</span>
+            <select id="category" aria-label="Filter by category"><option>All categories</option></select>
+            <svg class="icon"><use href="/assets/icons.svg#chevron-down"/></svg>
+          </label>
+          <label class="picker">
+            <span id="sortLabel">Newest first</span>
+            <select id="sort" aria-label="Sort tools">
+              <option value="new">Newest first</option><option value="stars">Most stars</option><option value="az">Name A–Z</option>
+            </select>
+            <svg class="icon"><use href="/assets/icons.svg#chevron-down"/></svg>
+          </label>
+          <div class="views" role="group" aria-label="Display options">
+            <button id="grid" aria-label="Grid view" title="Grid view" aria-pressed="true"><svg class="icon"><use href="/assets/icons.svg#layout-grid"/></svg></button>
+            <button id="list" aria-label="List view" title="List view" aria-pressed="false"><svg class="icon"><use href="/assets/icons.svg#list"/></svg></button>
+          </div>
+        </div>
+        <p id="scope" hidden></p>
+        <p id="notice" class="sr" role="status"></p>
+        <div id="results"><p>Loading tools…</p></div>
+        <div id="more" hidden><button id="showMore" class="outline">Show more tools</button><span></span></div>
+        <noscript><p>Enable JavaScript to filter tools, or <a href="https://github.com/FordanG/open-source-stack">read the collection on GitHub</a>.</p></noscript>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Curated by <a href="https://vendrato.com/">Vendrato</a></span>
+      <span id="last"></span>
+      <a id="backToTop" href="#top">Back to top <svg class="icon"><use href="/assets/icons.svg#arrow-up"/></svg></a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="dialogTitle">
+    <div class="dialogHead"><button aria-label="Close" id="close" autofocus><svg class="icon"><use href="/assets/icons.svg#x"/></svg></button></div>
+    <div id="panel"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

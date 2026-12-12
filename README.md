@@ -1,5 +1,7 @@
 # 🧰 Open Source Stack
 
+**[Browse the directory at stack.vendrato.com](https://stack.vendrato.com/)** · Search by task, filter by category and save tools in your browser. No GitHub account needed.
+
 Find software you can host yourself for scheduling, team projects, business operations and more.
 
 Daily discovery checks for projects with at least 1,000 GitHub stars, recent commits and self-hosting instructions. Stars reflect the date listed. Some older entries have since been archived or changed licenses. Check the current repository before choosing a tool.
@@ -1855,6 +1857,8 @@ Daily discovery checks for projects with at least 1,000 GitHub stars, recent com
 ---
 
 ## Contributing
+
+See the [directory guide](docs/directory.md) to preview the website or update its summaries and links.
 
 This list is maintained by HachiPoppo via daily automated discovery. Projects are evaluated on:
 - **Stars:** Minimum 1K+ (indicates community trust)

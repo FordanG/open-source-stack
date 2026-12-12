@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 300">
+  <defs>
+    <pattern id="grid" width="52" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 13 26 0 52 13 26 26Z" stroke="#b3afa5" stroke-width=".75" fill="none"/>
+    </pattern>
+    <radialGradient id="fade"><stop offset=".12" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="edge"><ellipse cx="256" cy="150" rx="256" ry="150" fill="url(#fade)"/></mask>
+    <pattern id="stripe" width="4" height="3" patternUnits="userSpaceOnUse">
+      <path d="M1 0v3" stroke="#231f1d" stroke-width="1"/>
+    </pattern>
+    <g id="plate" stroke-linejoin="round" stroke-width="2.4" stroke="#181816">
+      <path fill="currentColor" d="M-126-7Q-126-12-116-17L-12-69Q0-75 12-69L116-17Q126-12 126-7V11Q126 17 116 22L12 74Q0 80-12 74L-116 22Q-126 17-126 11Z"/>
+      <path fill="url(#stripe)" stroke="none" d="M0 58 126-7V11Q126 17 116 22L12 74Q5 77 0 77Z"/>
+      <path fill="currentColor" d="M-116-17-12-69Q0-75 12-69L116-17Q136-7 116 3L12 55Q0 61-12 55L-116 3Q-136-7-116-17Z"/>
+    </g>
+    <g id="block" stroke="#181816" stroke-width="2" stroke-linejoin="round">
+      <path fill="currentColor" d="m-20 0 20-10 20 10v22L0 32l-20-10Z"/>
+      <path fill="none" d="M-20 0 0 10 20 0M0 10v22"/>
+      <path fill="url(#stripe)" stroke="none" d="M0 10 20 0v22L0 32Z"/>
+    </g>
+    <g id="cross" stroke="#292822" stroke-width="1.6"><path d="M-5 0H5M0-5V5"/></g>
+  </defs>
+  <path fill="url(#grid)" mask="url(#edge)" d="M0 0H512V300H0Z"/>
+  <g transform="translate(270 188)">
+    <path fill="#181816" opacity=".12" d="m-128 17 122-60q12-6 24 0l122 60q14 7 0 14L18 92q-12 6-24 0l-122-61q-14-7 0-14"/>
+    <use href="#plate" color="#222220"/>
+    <path fill="none" stroke="#faf9f5" stroke-width="2" stroke-linecap="round" d="m-108 16 32 16m6 3 9 4"/>
+    <g fill="#ff6025"><circle cx="-30" cy="54" r="2.6"/><circle cx="-21" cy="58.5" r="2.6"/></g>
+    <g transform="translate(0 -44)">
+      <use href="#plate" color="#ff602b"/>
+      <path fill="none" stroke="#201e19" stroke-width="3" stroke-linecap="round" d="m-106 17 29 14.5m6 3 13 6.5"/>
+      <circle fill="#171614" cx="-24" cy="58" r="3"/>
+    </g>
+    <g transform="translate(0 -88)">
+      <use href="#plate" color="#fffef9"/>
+      <g transform="matrix(1 .5 -1 .5 0 -8)" stroke="#191917" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter" fill="none">
+        <path d="m-20 -21 -20 21 20 21M20-21 40 0 20 21"/>
+        <path stroke="#f05123" d="m6-25-12 50"/>
+      </g>
+      <path fill="none" stroke="#181816" stroke-width="2.6" stroke-linecap="round" d="m-105 18 23 11.5m6 3 6 3"/>
+      <circle fill="#f05123" cx="-25" cy="57" r="3"/>
+    </g>
+  </g>
+  <g stroke="#39372f" stroke-width="1.5" stroke-dasharray="4 5" fill="none">
+    <path d="M137 163 88 138v-29M400 130l48-24V84M398 185l35 18v20M152 200l-52 26v13"/>
+  </g>
+  <use href="#block" transform="translate(88 88)" color="#ff602b"/>
+  <use href="#block" transform="translate(448 66) scale(.78)" color="#fffef9"/>
+  <use href="#block" transform="translate(432 216) scale(.86)" color="#ff602b"/>
+  <use href="#cross" x="168" y="51"/><use href="#cross" x="100" y="241"/><use href="#cross" x="390" y="67"/>
+  <circle cx="58" cy="193" r="3.7" fill="#f05123"/><circle cx="460" cy="152" r="3.7" fill="#181816"/>
+</svg>
