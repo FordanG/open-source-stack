@@ -28,11 +28,11 @@ Daily discovery checks for projects with at least 1,000 GitHub stars, recent com
 | [Content & CMS](#content--cms) | Payload, Directus, Weblate |
 | [E-Commerce](#e-commerce) | Medusa |
 | [AI & Machine Learning](#ai--machine-learning) | Dify, Mem0, OpenViking, Onyx, Dexter, Airi, Langfuse, LibreChat, Open WebUI, Kronos, LiteLLM, LibreTranslate |
-| [DevOps & Infrastructure](#devops--infrastructure) | Dokploy, Coolify, OpenCTI, Infisical, restic, Homepage, Semaphore UI, NetBox, BunkerWeb, MeshCentral |
+| [DevOps & Infrastructure](#devops--infrastructure) | Dokploy, Coolify, OpenCTI, Infisical, restic, Homepage, Semaphore UI, NetBox, BunkerWeb, MeshCentral, Technitium DNS Server |
 | [Auth & Identity](#auth--identity) | ZITADEL, Hexclave, Password Pusher, Vaultwarden |
 | [Forms & Surveys](#forms--surveys) | Formbricks, Fider |
 | [Email & Marketing](#email--marketing) | Listmonk, Shlink, Plunk, Stalwart, Mautic |
-| [Finance & Invoicing](#finance--invoicing) | IDURAR, Invoicerr, TaxHacker, ERPNext, OpenBB, Crater, Kimai, Actual Budget, Firefly III |
+| [Finance & Invoicing](#finance--invoicing) | IDURAR, Invoicerr, TaxHacker, ERPNext, OpenBB, Crater, Kimai, Actual Budget, Firefly III, Frappe HR |
 | [Automation & Workflows](#automation--workflows) | n8n, Windmill, ToolJet, Activepieces, Appsmith |
 | [Database & Storage](#database--storage) | NocoDB, PocketBase, MinIO, Databasus, Supavisor, Nextcloud, Syncthing |
 | [Developer Tools](#developer-tools) | GitNexus, Yaade, Refine, OpenWork, Gogs, Tabby, Chandra, Fastfetch, Archon |
@@ -827,7 +827,16 @@ Daily discovery checks for projects with at least 1,000 GitHub stars, recent com
 - **Source:** Repository README and GitHub repository/commit metadata; not runtime-tested. Rendered-site inspection unavailable because PinchTab was offline.
 - **Added:** 2026-10-11
 
-
+### Technitium DNS Server
+- **Repo:** [TechnitiumSoftware/DnsServer](https://github.com/TechnitiumSoftware/DnsServer)
+- **Stars:** 10,595 (checked 2026-12-14)
+- **License:** GPL-3.0
+- **What it does:** Technitium DNS Server handles domain name lookups and records network activity in DNS logs.
+- **Self-host:** A Docker image is available on Docker Hub for self-hosting.
+- **Why it's useful:** A home user can review DNS logs to see which domains their network requests.
+- **Latest commit checked:** [2026-12-05](https://github.com/TechnitiumSoftware/DnsServer/commit/9c16176002f17d88a255180d2668169411dc39e7)
+- **Source:** [Upstream README](https://github.com/TechnitiumSoftware/DnsServer#readme)
+- **Added:** 2026-12-14
 
 ---
 
@@ -1148,6 +1157,17 @@ Daily discovery checks for projects with at least 1,000 GitHub stars, recent com
 - **Latest commit checked:** [2026-12-11](https://github.com/firefly-iii/firefly-iii/commit/37bd1f624c17b86228906d2facac76040c11af2d)
 - **Source:** [Project README](https://github.com/firefly-iii/firefly-iii#readme)
 - **Added:** 2026-12-13
+
+### Frappe HR
+- **Repo:** [frappe/hrms](https://github.com/frappe/hrms)
+- **Stars:** 9,257 (checked 2026-12-14)
+- **License:** GPL-3.0
+- **What it does:** Frappe HR manages employee records, onboarding, leave and payroll.
+- **Self-host:** The documented installation uses Docker Compose and Git to run Frappe HR locally.
+- **Why it's useful:** An agency can track employee leave and process monthly payroll.
+- **Latest commit checked:** [2026-12-13](https://github.com/frappe/hrms/commit/f79e4c726ac42592353b141a0bb16f8c6a58613c)
+- **Source:** [Upstream README](https://github.com/frappe/hrms#readme)
+- **Added:** 2026-12-14
 
 ---
 
