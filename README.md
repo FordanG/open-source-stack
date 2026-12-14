@@ -34,13 +34,13 @@ Daily discovery checks for projects with at least 1,000 GitHub stars, recent com
 | [Email & Marketing](#email--marketing) | Listmonk, Shlink, Plunk, Stalwart, Mautic |
 | [Finance & Invoicing](#finance--invoicing) | IDURAR, Invoicerr, TaxHacker, ERPNext, OpenBB, Crater, Kimai, Actual Budget, Firefly III, Frappe HR |
 | [Automation & Workflows](#automation--workflows) | n8n, Windmill, ToolJet, Activepieces, Appsmith |
-| [Database & Storage](#database--storage) | NocoDB, PocketBase, MinIO, Databasus, Supavisor, Nextcloud, Syncthing |
+| [Database & Storage](#database--storage) | NocoDB, PocketBase, MinIO, Databasus, Supavisor, Nextcloud, Syncthing, FileGator |
 | [Developer Tools](#developer-tools) | GitNexus, Yaade, Refine, OpenWork, Gogs, Tabby, Chandra, Fastfetch, Archon |
 | [Document Management](#document-management) | DocuSeal, Paperless-ngx, Gotenberg |
-| [Productivity](#productivity) | AFFiNE, Super Productivity, SiYuan, linkding, Memos, BookStack, PairDrop, Karakeep, FreshRSS, LanguageTool, Docmost, Mealie |
+| [Productivity](#productivity) | AFFiNE, Super Productivity, SiYuan, linkding, Memos, BookStack, PairDrop, Karakeep, FreshRSS, LanguageTool, Docmost, Mealie, ryot |
 | [Emergency & Preparedness](#emergency--preparedness) | Project N.O.M.A.D |
 | [IT Asset Management](#it-asset-management) | Snipe-IT |
-| [Design & Media](#design--media) | Postiz, Voicebox, Penpot, draw.io, Webstudio |
+| [Design & Media](#design--media) | Postiz, Voicebox, Penpot, draw.io, Webstudio, PiGallery 2 |
 
 ---
 
@@ -1244,6 +1244,16 @@ Daily discovery checks for projects with at least 1,000 GitHub stars, recent com
 - **Source:** Upstream README and GitHub metadata; Jev relevance 2.87/3, manually reviewed for usefulness and topic overlap. Not runtime-tested or visually inspected (PinchTab unavailable).
 - **Added:** 2026-10-23
 
+### PiGallery 2
+- **Repo:** [bpatrik/pigallery2](https://github.com/bpatrik/pigallery2)
+- **Stars:** 2,367 (checked 2026-12-15)
+- **License:** MIT
+- **What it does:** PiGallery 2 displays existing photo folders as a web gallery without changing the original photos.
+- **Self-host:** The documented Docker Compose setup includes nginx and HTTPS.
+- **Why it's useful:** A photographer can browse a photo collection hosted on a Raspberry Pi.
+- **Latest commit checked:** [2026-12-14](https://github.com/bpatrik/pigallery2/commit/ef1a8261d39191799b8ecd2b3168af731fe214b2)
+- **Source:** [Upstream README](https://github.com/bpatrik/pigallery2#readme)
+- **Added:** 2026-12-15
 
 ---
 
@@ -1459,6 +1469,16 @@ Daily discovery checks for projects with at least 1,000 GitHub stars, recent com
 - **Source:** Repository README and GitHub repository/commit metadata; not runtime-tested. Rendered-site inspection unavailable because PinchTab was offline.
 - **Added:** 2026-10-13
 
+### FileGator
+- **Repo:** [filegator/filegator](https://github.com/filegator/filegator)
+- **Stars:** 3,102 (checked 2026-12-15)
+- **License:** MIT
+- **What it does:** FileGator lets multiple users manage files and folders through a web browser.
+- **Self-host:** FileGator runs in a Docker container using the published image.
+- **Why it's useful:** An agency can share project folders with colleagues and control who can access each folder.
+- **Latest commit checked:** [2026-12-14](https://github.com/filegator/filegator/commit/7bb2c6fa339f25ade24e7477fe542a4255cf26f5)
+- **Source:** [Upstream README](https://github.com/filegator/filegator#readme)
+- **Added:** 2026-12-15
 
 ---
 
@@ -1858,6 +1878,16 @@ Daily discovery checks for projects with at least 1,000 GitHub stars, recent com
 - **Source:** Upstream README and GitHub repository/commit metadata; Jev relevance 2.92/3, manually reviewed for usefulness and topic overlap. Not runtime-tested or visually inspected (PinchTab connection refused).
 - **Added:** 2026-10-25
 
+### ryot
+- **Repo:** [IgnisDa/ryot](https://github.com/IgnisDa/ryot)
+- **Stars:** 3,699 (checked 2026-12-15)
+- **License:** GPL-3.0
+- **What it does:** Ryot tracks books, shows, games and workouts in one place.
+- **Self-host:** Ryot runs through Docker Compose with a PostgreSQL database.
+- **Why it's useful:** An individual can keep a record of books read and workouts completed.
+- **Latest commit checked:** [2026-12-09](https://github.com/IgnisDa/ryot/commit/9fb1cc554629ff498f1c877c5a554547f6997cd2)
+- **Source:** [Upstream README](https://github.com/IgnisDa/ryot#readme)
+- **Added:** 2026-12-15
 
 ---
 
